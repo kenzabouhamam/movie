@@ -1,0 +1,32 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg:      #0d0d1a;
+  --bg2:     #13132a;
+  --bg3:     #1a1a35;
+  --accent:  #e50914;
+  --gold:    #f5c518;
+  --teal:    #5DCAA5;
+  --blue:    #378ADD;
+  --white:   #ffffff;
+  --muted:   #9ca3af;
+  --border:  rgba(255,255,255,0.08);
+  --card-bg: rgba(255,255,255,0.04);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  min-height: 100vh;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.fade-up { animation: fadeUp 0.5s ease both; }
